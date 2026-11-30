@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  "generated": "2026-10-12T15:47",
+  "generated": "2026-11-30T09:00",
   "projects": [
     {
       "folder": "macro_dashboard",
@@ -15,21 +15,20 @@ window.PORTFOLIO_DATA = {
         "Live site": "https://soll1xz.github.io/Macro-Dashboard/",
         "GitHub": "https://github.com/SoLl1XZ/Macro-Dashboard"
       },
-      "updated": "2026-10-12",
+      "updated": "2026-10-30",
       "image": "images/macro_dashboard.jpg"
     },
     {
-      "folder": "backtester",
-      "title": "Multi-Factor Backtester",
-      "description": "A Python backtester for multi-factor strategies on individual stocks. Each month every stock in the universe is ranked on factors such as momentum and low volatility; the strategy buys the top-ranked names and is compared with benchmarks after trading costs. Built with strict rules against look-ahead bias and a point-in-time S&P 500 universe.",
+      "folder": "madplan",
+      "title": "Madplan",
+      "description": "A meal planner built as a private Claude artifact. Claude plans a week of protein-rich dinners that reuse ingredients and stay within a weekly budget, and the page turns them into one merged shopping list grouped by store section, with checkboxes for use on a phone in the shop. Dishes can be swapped one at a time, saved as favorites and placed on any day. The logic lives in pure, tested JavaScript functions, and the data is kept in the artifact's database.",
       "tags": [
-        "Python",
-        "pandas",
-        "NumPy",
-        "Chart.js"
+        "JavaScript",
+        "HTML/CSS",
+        "Claude artifacts"
       ],
       "links": {},
-      "updated": "2026-10-12"
+      "updated": "2026-11-10"
     }
   ]
 };
