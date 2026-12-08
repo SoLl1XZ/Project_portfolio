@@ -9,7 +9,7 @@
        script), because it already has macOS permission to read ~/Documents. -->
   <key>ProgramArguments</key>
   <array>
-    <string>/Library/Frameworks/Python.framework/Versions/3.11/bin/python3</string>
+    <string>/opt/homebrew/bin/python3.15</string>
     <string>/Users/eriklokkegaard/Documents/Code/Projects/portfolio/publish.py</string>
   </array>
   <key>WorkingDirectory</key>
