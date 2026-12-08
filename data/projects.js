@@ -1,6 +1,23 @@
 window.PORTFOLIO_DATA = {
-  "generated": "2026-12-08T09:26",
+  "generated": "2026-12-08T09:33",
   "projects": [
+    {
+      "folder": "stock_engine",
+      "title": "Stock Engine",
+      "description": "A static lookup site for US-listed stocks. Search by ticker or company name to see price history against the S&P 500 and the sector, key figures, financial statements and growth rates. A Python pipeline builds the pages from SEC EDGAR and Yahoo Finance data, and GitHub Actions publishes them.",
+      "tags": [
+        "Python",
+        "JavaScript",
+        "HTML/CSS",
+        "GitHub Actions"
+      ],
+      "links": {
+        "Live site": "https://soll1xz.github.io/Stock_engine/",
+        "GitHub": "https://github.com/SoLl1XZ/Stock_engine"
+      },
+      "updated": "2026-12-08",
+      "image": "images/stock_engine.jpg"
+    },
     {
       "folder": "macro_dashboard",
       "title": "Macro Dashboard",
@@ -17,22 +34,6 @@ window.PORTFOLIO_DATA = {
       },
       "updated": "2026-10-30",
       "image": "images/macro_dashboard.jpg"
-    },
-    {
-      "folder": "stock_engine",
-      "title": "Stock Engine",
-      "description": "A static lookup site for US-listed stocks. Search by ticker or company name to see price history against the S&P 500 and the sector, key figures, financial statements and growth rates. A Python pipeline builds the pages from SEC EDGAR and Yahoo Finance data, and GitHub Actions publishes them.",
-      "tags": [
-        "Python",
-        "JavaScript",
-        "HTML/CSS",
-        "GitHub Actions"
-      ],
-      "links": {
-        "Live site": "https://soll1xz.github.io/Stock_engine/",
-        "GitHub": "https://github.com/SoLl1XZ/Stock_engine"
-      },
-      "updated": "2026-12-08"
     },
     {
       "folder": "madplan",
