@@ -25,7 +25,7 @@ Visuelle tests: browser-panelet i Claude kan ikke indlæse CSS/JS fra `file://`.
 - Repo: https://github.com/SoLl1XZ/Project_portfolio (offentligt). Siden: https://soll1xz.github.io/Project_portfolio/
 - GitHub Pages publicerer `main` fra roden uden byggetrin. `.nojekyll` slår Jekyll fra, så fx `CLAUDE.md` ikke bliver til en side.
 - Commits bruger noreply-adressen `222303744+SoLl1XZ@users.noreply.github.com` (sat i repoets lokale git-config), aldrig gmail.
-- Kun Macro Dashboard og Backtester vises (Eriks valg 2026-10-12). De andre projekter har `"hidden": true` i deres `portfolio.json`.
+- Siden viser Macro Dashboard, Madplan og Stock Engine (Stock Engine tilføjet 2026-12-08). De andre projekter har `"hidden": true` i deres `portfolio.json`.
 
 ## Automatisk opdatering
 
