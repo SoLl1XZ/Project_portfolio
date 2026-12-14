@@ -87,7 +87,7 @@ Eksempel på `portfolio.json`:
 - `macro_dashboard.jpg` er 800×500 fra browser-panelet (fanen Global, mørk tilstand). Et skarpere billede med samme
   navn og forhold 16:10 kan erstatte det.
 - Det store kort står side om side fra 900 px. Under det ligger billedet øverst, ellers bliver det en smal stribe.
-- Backtester har intet billede, før dens dashboard (dens M4) findes. Brug aldrig et opdigtet diagram.
+- Brug aldrig et opdigtet diagram som billede.
 
 ## Vigtige beslutninger
 

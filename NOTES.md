@@ -10,7 +10,6 @@
 **Åbent:**
 - `images/macro_dashboard.jpg` er fra 12-10 og mangler fanen Sydamerika (Erik beholder det).
 - Brave headless gemte ingen skærmbilledfil fra Claude.
-- `CLAUDE.md` nævner stadig Backtester, som er slettet.
 
 **Næste skridt:**
 - Intet planlagt. Opdatér teksterne i projekternes `portfolio.json`, når et projekt ændrer sig meget.
