@@ -2,7 +2,7 @@
 
 > Genereret af `build_index.py`. Ret ikke i hånden.
 
-Op: [[INDEKS]] · Noter: [[Projects/portfolio/CLAUDE|CLAUDE]] · [[Projects/portfolio/NOTES|NOTES]]
+Op: [[INDEKS]] · Noter: [[Projects/portfolio/CLAUDE|CLAUDE]] · [[Projects/portfolio/NOTES|NOTES]] · [[Projects/portfolio/NOTES-arkiv|NOTES-arkiv]]
 
 ## Kodefiler (9)
 

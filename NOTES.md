@@ -1,13 +1,16 @@
 # NOTES – portfolio
 
-## Status (2026-12-08)
+## Status (2026-12-14)
 
 **Hvor vi er:**
-- Siden viser Stock Engine (med `images/stock_engine.jpg`), Macro Dashboard og Madplan. 42 tests bestået.
-- `launchd/com.eriklokkegaard.portfolio-build.plist` bruger `/opt/homebrew/bin/python3.15`; jobbet er genindlæst.
+- Siden er opdateret: nye tekster for Macro Dashboard og Madplan og nye datoer (`045e98a`). Online er magen til `data/projects.js`, intet vandret overløb ved 320, 768 og 1024 px.
+- Ugejobbet kørte 14-12 kl. 9 med Python 3.15: committede, pushede, exit 0.
+- 42 tests bestået.
 
 **Åbent:**
-- Ugejobbet er ikke kørt med 3.15 (kun læseadgang til `~/Documents` er testet via launchd).
+- `images/macro_dashboard.jpg` er fra 12-10 og mangler fanen Sydamerika (Erik beholder det).
+- Brave headless gemte ingen skærmbilledfil fra Claude.
+- `CLAUDE.md` nævner stadig Backtester, som er slettet.
 
 **Næste skridt:**
-- Tjek `logs/build.log` efter kørslen mandag 14-12 kl. 9.
+- Intet planlagt. Opdatér teksterne i projekternes `portfolio.json`, når et projekt ændrer sig meget.
