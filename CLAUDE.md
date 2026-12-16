@@ -88,6 +88,7 @@ Eksempel på `portfolio.json`:
   navn og forhold 16:10 kan erstatte det.
 - Det store kort står side om side fra 900 px. Under det ligger billedet øverst, ellers bliver det en smal stribe.
 - Brug aldrig et opdigtet diagram som billede.
+- Claude kan ikke gemme skærmbilleder som fil her (browser-panelet giver ingen fil, Brave headless fejlede 14-12). Erik tager dem selv.
 
 ## Vigtige beslutninger
 
